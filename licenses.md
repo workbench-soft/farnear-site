@@ -123,7 +123,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## @tanstack/react-virtual - 3.14.26 (MIT)
+## @tanstack/react-virtual - 3.14.28 (MIT)
 
 MIT License
 
@@ -147,7 +147,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## @tanstack/virtual-core - 3.19.11 (MIT)
+## @tanstack/virtual-core - 3.19.13 (MIT)
 
 MIT License
 
@@ -179,7 +179,7 @@ Full text: https://spdx.org/licenses/UNLICENSED.html
 
 Full text: https://spdx.org/licenses/UNLICENSED.html
 
-## i18next - 27.1.5 (MIT)
+## i18next - 27.2.9 (MIT)
 
 The MIT License (MIT)
 
@@ -219,7 +219,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## lucide-react - 1.75.0 (ISC)
+## lucide-react - 1.80.0 (ISC)
 
 ISC License
 
@@ -543,7 +543,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## react-i18next - 18.0.2 (MIT)
+## react-i18next - 18.0.3 (MIT)
 
 The MIT License (MIT)
 
