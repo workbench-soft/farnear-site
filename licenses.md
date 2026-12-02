@@ -795,6 +795,10 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
+## @workbench-soft/drawing-core - 0.1.0 (UNLICENSED)
+
+Full text: https://spdx.org/licenses/UNLICENSED.html
+
 ## @workbench-soft/fast-scroll - 0.2.1 (UNLICENSED)
 
 Full text: https://spdx.org/licenses/UNLICENSED.html
