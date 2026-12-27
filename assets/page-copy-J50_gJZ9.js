@@ -1,0 +1,1 @@
+import{i as e}from"./language-choice-Bhgk4UZ4.js";import{t}from"./phone-language-BqWLeSkh.js";function n(){let n=function(e,n,r){return e===`#ru`?`ru`:e===`#en`?`en`:(n===`phone`?t(r):n)===`ru`?`ru`:`en`}(location.hash,e.get(),navigator.languages);document.documentElement.dataset.copy=n,document.documentElement.lang=n}n(),addEventListener(`hashchange`,n);
